@@ -13,7 +13,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 COLUMNS = ["Legal name", "USDOT number", "State", "Phone", "Email", "Power units", "Added by FMCSA", "Source"]
 ROWS = [
     {"_id": f"r{n}", "_date": f"2026-11-1{n}", "Legal name": f"Carrier {n} LLC", "USDOT number": str(4000000 + n), "State": "TX",
-     "Phone": "", "Email": "", "Power units": str(n - 1) if n < 4 else None, "Added by FMCSA": f"2026-11-1{n}",
+     "Phone": "", "Email": "", "Power units": str(n + -1) if n < 4 else None, "Added by FMCSA": f"2026-11-1{n}",
      "Source": f"https://safer.fmcsa.dot.gov/query.asp?query_string={4000000 + n}"}
     for n in range(1, 5)
 ]
